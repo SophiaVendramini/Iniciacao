@@ -1,0 +1,182 @@
+:root {
+  --bg: #ffffff;
+  --muted: #f7f7f7;
+  --border: #e7e7e7;
+  --accent: #3FA44A;
+  --text: #111827;
+  --muted-text: #707070;
+  --card-bg: #ffffff;
+  --radius: 10px;
+  --radius-small: 8px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page {
+  max-width: 1280px;
+  margin: 20px auto;
+  padding: 18px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+}
+.topnav {
+  display: flex;
+  gap: 22px;
+  font-size: 15px;
+  color: var(--muted-text);
+}
+.topnav a {
+  text-decoration: none;
+  color: inherit;
+  transition: color .12s;
+}
+.topnav a:hover {
+  color: var(--text);
+}
+
+/* Título */
+.title {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+/* Formulário */
+.form-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+  margin-bottom: 18px;
+}
+.field {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+.row {
+  display: flex;
+  gap: 12px;
+}
+.btn {
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+
+/* Mapa */
+.map-wrap {
+  margin-top: 18px;
+  height: 420px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Comparativo */
+.resultados-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+.resultados-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.tabela-rotas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.coluna {
+  background: #f8f9fc;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.05);
+}
+
+.coluna h3 {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.coluna p {
+  background: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  margin: 10px 0;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.coluna p strong {
+  color: #222;
+}
+
+#tempoSustentavel, #distanciaSustentavel, #co2Sustentavel {
+  color: #3FA44A;
+  font-weight: 600;
+}
+
+#tempoTradicional, #distanciaTradicional, #co2Tradicional {
+  color: #d90429;
+  font-weight: 600;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  color: #b6b6b6;
+  font-size: 13px;
+  margin-top: 28px;
+}
+
+/* Responsivo */
+@media(max-width: 900px) {
+  .row { flex-direction: column; }
+  .tabela-rotas { grid-template-columns: 1fr; }
+  .coluna { width: 100%; }
+  .map-wrap { height: 320px; }
+}

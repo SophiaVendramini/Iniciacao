@@ -1,0 +1,119 @@
+<!-- Iniciação Científica Sophia Vendramini -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rota Sustentável — Comparativo de Rotas</title>
+
+    <!-- Fonte -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="brand">Rota Sustentável</div>
+        <nav class="topnav">
+          <a href="#">Início</a>
+          <a href="#">Rotas</a>
+          <a href="#">Relatórios</a>
+          <a href="#">Configurações</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1 class="title">Otimização e Comparativo de Rotas</h1>
+
+        <section class="card form-card">
+          <input
+            id="pontoPartida"
+            type="text"
+            placeholder="Ponto de Partida (Rua, Número, Cidade)"
+            class="field"
+          />
+          <input
+            id="destino"
+            type="text"
+            placeholder="Destino (Rua, Número, Cidade)"
+            class="field"
+          />
+
+          <div class="row">
+            <select id="tipoVeiculo" class="field">
+              <option value="Carro">Carro</option>
+              <option value="Moto">Moto</option>
+              <option value="Caminhão">Caminhão</option>
+            </select>
+
+            <select id="combustivel" class="field">
+              <option value="Gasolina">Gasolina</option>
+              <option value="Diesel">Diesel</option>
+              <option value="Elétrico">Elétrico</option>
+            </select>
+          </div>
+
+          <button id="optimizeBtn" class="btn">Comparar Rotas</button>
+        </section>
+
+        <div class="map-wrap">
+          <div id="map"></div>
+        </div>
+
+        <section id="resultados" class="resultados-container">
+          <h2>Comparativo de Rotas</h2>
+          <div class="tabela-rotas">
+            <div class="coluna">
+              <h3>Rota Sustentável 🌱</h3>
+              <p>
+                <strong>Tempo estimado:</strong>
+                <span id="tempoSustentavel">—</span>
+              </p>
+              <p>
+                <strong>Distância:</strong>
+                <span id="distanciaSustentavel">—</span>
+              </p>
+              <p>
+                <strong>Emissão CO₂:</strong> <span id="co2Sustentavel">—</span>
+              </p>
+            </div>
+
+            <div class="coluna">
+              <h3>Rota Tradicional 🚗</h3>
+              <p>
+                <strong>Tempo estimado:</strong>
+                <span id="tempoTradicional">—</span>
+              </p>
+              <p>
+                <strong>Distância:</strong>
+                <span id="distanciaTradicional">—</span>
+              </p>
+              <p>
+                <strong>Emissão CO₂:</strong> <span id="co2Tradicional">—</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          Plataforma em desenvolvimento — Projeto de Iniciação Científica
+        </footer>
+      </main>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Script do projeto -->
+    <script src="script.js"></script>
+  </body>
+</html>
